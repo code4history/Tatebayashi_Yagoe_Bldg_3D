@@ -2,8 +2,11 @@
 
 群馬県館林市本町 2 丁目にあった谷越ビル（1971 年竣工・2021 年解体）を、写真から立体で復元した習作です。
 
-- **見る**: [docs/index.html](docs/index.html) をブラウザーで開きます（1 枚で動き、外との通信はありません）
-- **使う**: [docs/cc0/](docs/cc0/) の模型データ（CC0）
+- **見る**: https://code4history.dev/Tatebayashi_Yagoe_Bldg_3D/
+- **使う**: [CC0 の模型データ](https://code4history.dev/Tatebayashi_Yagoe_Bldg_3D/cc0/)
+- **参照した資料**: [SOURCES.md](SOURCES.md)
+
+閲覧画面は [docs/index.html](docs/index.html) の 1 枚だけで動きます。手元に保存して開くこともできます。
 
 ## 模型データ（CC0）
 
