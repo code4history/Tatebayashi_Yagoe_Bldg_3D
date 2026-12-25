@@ -25,9 +25,27 @@
 | 1 | [谷越ビル。（みんカラ・BC5～BP5のブログ）](https://minkara.carview.co.jp/userid/171258/blog/44883541/) | 2021-02-26。解体の直前。北側面の確認 |
 | 2 | [石川第2ビル・旧タデヌマ洋品店 ほか（館林くらし）](https://tatebayashi.info/honcho-street-5) | 2021-04-08。北側面と北の端の壁 |
 
+## 制作者が撮った写真（12 枚）
+
+Wikimedia Commons で公開しています（[カテゴリ](https://commons.wikimedia.org/wiki/Category:Yagoe_Building,_Tatebayashi)。撮影: Kochizufan、CC BY-SA 4.0）。店先の割り付け、2 階の外廊下、螺旋階段、北側面は、おもにこの写真から測りました。
+
+| 撮影日 | 写真 | 内容 |
+|---|---|---|
+| 2018-05-03 | [Whole View](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_Whole_View.jpg) | 通りから見た全景 |
+| 2019-03-07 | [Kawashima Drag Store](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_Kawashima_Drag_Store.jpg) | かわしま薬局 |
+| 2019-03-07 | [Sanukiya](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_Sanukiya.jpg) | さぬきや |
+| 2019-03-07 | [BENIYA 1](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_BENIYA_1.jpg) | ベニヤと隣の店の突き出し看板 |
+| 2019-03-07 | [BENIYA 2](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_BENIYA_2.jpg) | ベニヤ |
+| 2019-03-07 | [SUZUKI STORE](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_SUZUKI_STORE.jpg) | スズキストア |
+| 2019-03-07 | [Aoki Toy](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_Aoki_Toy.jpg) | おもちゃのアオキ |
+| 2019-07-14 | [In Festival](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_In_Festival.jpg) | 館林まつりの日。階段の幕 |
+| 2020-02-11 | [2F 1](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_2F_1.jpg) | 2 階の外廊下 |
+| 2020-02-11 | [2F 2](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_2F_2.jpg) | 2 階の外廊下の床 |
+| 2020-02-11 | [Stair](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_Stair.jpg) | 螺旋階段の内側 |
+| 2021-03-28 | [Destroying](https://commons.wikimedia.org/wiki/File:Yagoe_building_-_Destroying.jpg) | 解体工事中。北側面 |
+
 ## そのほか
 
-- 制作者が撮った写真 12 枚（非公開）。店先、2 階の外廊下、螺旋階段、北側面
 - 国土地理院の空中写真（[地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)。1974〜1986 年、2009 年、2022 年ほか）。間口、奥行き、屋上の段差
 - 屋号「みず志ま」の字の手本: [移転先の店のページの控え](https://web.archive.org/web/20260416084609/https://tsutsuzi.com/shoplist/mizushima/)の写真。閲覧画面だけで使い、CC0 の模型データには入れていません
 - 事実と表記の確認: [谷越ビル（Wikipedia）](https://ja.wikipedia.org/wiki/%E8%B0%B7%E8%B6%8A%E3%83%93%E3%83%AB)、[館林市の計画書](https://www.city.tatebayashi.gunma.jp/s091/shisei/020/keikaku2.pdf#page=42)（初山うちわ）
@@ -35,7 +53,7 @@
 ## 地図サービスの街路画像について
 
 制作の途中では、Google ストリートビューの画面も見ています。この公開版では、それだけが手がかりだった部分（2012 年の日よけと横断幕、北の壁ぎわのツタ、一部の配管と品物など）を外しました。
-南側面、北側面、両端の壁、店先の割り付けは、上に挙げた写真だけを使って測り直しました。
+南側面、北側面、両端の壁、店先の割り付けは、上に挙げた写真だけを使って測り直しました。2 階の窓、屋上の小さな設備、路面は、上の写真と見比べて確かめたもので、測り直してはいません。
 
 ## 推定と創作
 
