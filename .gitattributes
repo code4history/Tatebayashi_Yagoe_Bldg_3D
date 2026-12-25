@@ -1,0 +1,3 @@
+# 模型データと 1 枚の画面は、差分を取らずにそのまま扱う
+*.glb binary
+docs/index.html -diff
